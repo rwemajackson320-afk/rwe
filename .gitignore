@@ -1,0 +1,25 @@
+# Streamlit secrets (ntigomba kujya kuri GitHub)
+.streamlit/secrets.toml
+
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Local test reports & temporary files
+reports.json
+*.log
+
+# VS Code & OS files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.DS_Store
+Thumbs.db

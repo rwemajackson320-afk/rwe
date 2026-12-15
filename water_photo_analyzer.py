@@ -1,0 +1,2 @@
+from water_photo_analyzer import render_water_photo_section
+render_water_photo_section(language=selected_language)

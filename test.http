@@ -1,0 +1,13 @@
+POST http://127.0.0.1:8000/analyze
+Content-Type: multipart/form-data; boundary=boundary
+
+--boundary
+Content-Disposition: form-data; name="volume_liters"
+
+50
+--boundary
+Content-Disposition: form-data; name="file"; filename="water.jpg"
+Content-Type: image/jpeg
+
+< ./water.jpg
+--boundary--
